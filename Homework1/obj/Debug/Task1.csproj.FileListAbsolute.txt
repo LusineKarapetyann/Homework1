@@ -1,0 +1,7 @@
+C:\projects\ConsoleApp5\ConsoleApp5\bin\Debug\ConsoleApp5.exe.config
+C:\projects\ConsoleApp5\ConsoleApp5\bin\Debug\ConsoleApp5.exe
+C:\projects\ConsoleApp5\ConsoleApp5\bin\Debug\ConsoleApp5.pdb
+C:\projects\ConsoleApp5\ConsoleApp5\obj\Debug\Task1.csproj.AssemblyReference.cache
+C:\projects\ConsoleApp5\ConsoleApp5\obj\Debug\Task1.csproj.CoreCompileInputs.cache
+C:\projects\ConsoleApp5\ConsoleApp5\obj\Debug\ConsoleApp5.exe
+C:\projects\ConsoleApp5\ConsoleApp5\obj\Debug\ConsoleApp5.pdb
